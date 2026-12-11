@@ -1,0 +1,54 @@
+$`LME Summary`
+Linear mixed model fit by REML. t-tests use Satterthwaite's method ['lmerModLmerTest']
+Formula: late_Fz ~ mir * exp + scale(block_n) + scale(zipf_frequency) +  
+    scale(word_length) + (1 | PID) + (1 | CID)
+   Data: df_7
+Control: lmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 1e+05))
+
+REML criterion at convergence: 16455.1
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-4.1426 -0.5516  0.0054  0.4817  6.0176 
+
+Random effects:
+ Groups   Name        Variance  Std.Dev. 
+ CID      (Intercept) 7.206e-13 8.489e-07
+ PID      (Intercept) 6.536e-01 8.084e-01
+ Residual             7.674e+01 8.760e+00
+Number of obs: 2291, groups:  CID, 36; PID, 16
+
+Fixed effects:
+                        Estimate Std. Error         df t value Pr(>|t|)  
+(Intercept)             -0.79560    0.27266   15.02513  -2.918   0.0106 *
+mir1                     0.27973    0.36604 2269.13267   0.764   0.4448  
+exp1                     0.21051    0.36604 2269.08151   0.575   0.5653  
+scale(block_n)           0.20951    0.18306 2269.11931   1.144   0.2525  
+scale(zipf_frequency)   -0.18155    0.25010 2269.12204  -0.726   0.4680  
+scale(word_length)      -0.09354    0.25010 2269.10985  -0.374   0.7084  
+mir1:exp1               -0.32305    0.73208 2269.08161  -0.441   0.6591  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Correlation of Fixed Effects:
+            (Intr) mir1   exp1   scl(b_) scl(z_) scl(w_)
+mir1         0.000                                      
+exp1         0.000  0.000                               
+scl(blck_n)  0.000  0.002  0.001                        
+scl(zpf_fr)  0.000 -0.003  0.000 -0.005                 
+scl(wrd_ln)  0.000 -0.002  0.001 -0.004   0.681         
+mir1:exp1    0.000  0.000  0.000 -0.001  -0.001  -0.002 
+optimizer (bobyqa) convergence code: 0 (OK)
+boundary (singular) fit: see help('isSingular')
+
+
+$EMMeans
+ mir      exp            emmean        SE    df  lower.CL    upper.CL
+ Neutral  Expected   -1.1214815 0.4183454 75.71 -1.954740 -0.28822259
+ Neutral  Unexpected -0.7494410 0.4180619 75.51 -1.582170  0.08328833
+ Mirative Expected   -0.6802297 0.4180613 75.51 -1.512958  0.15249849
+ Mirative Unexpected -0.6312423 0.4180614 75.51 -1.463971  0.20148610
+
+Degrees-of-freedom method: kenward-roger 
+Confidence level used: 0.95 
+

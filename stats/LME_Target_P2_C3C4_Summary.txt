@@ -1,0 +1,52 @@
+$`LME Summary`
+Linear mixed model fit by REML. t-tests use Satterthwaite's method [lmerModLmerTest]
+Formula: p2_C3C4 ~ type + block_n + word_length + zipf_frequency + (1 |  
+    PID) + (1 | CID)
+   Data: df_6
+
+REML criterion at convergence: 17463.3
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-5.3990 -0.5281 -0.0178  0.4932  4.6444 
+
+Random effects:
+ Groups   Name        Variance Std.Dev.
+ CID      (Intercept)   0.576   0.7589 
+ PID      (Intercept)   1.038   1.0189 
+ Residual             118.770  10.8982 
+Number of obs: 2291, groups:  CID, 36; PID, 16
+
+Fixed effects:
+                           Estimate Std. Error         df t value Pr(>|t|)  
+(Intercept)                 3.79012    2.19548   40.08569   1.726   0.0920 .
+typeNeutral\nunexpected     1.30266    0.64473 2236.47487   2.020   0.0435 *
+typeMirative\nexpected      0.38634    0.64359 2236.17873   0.600   0.5484  
+typeMirative\nunexpected    0.37905    0.64359 2236.22233   0.589   0.5559  
+block_n                    -0.02726    0.13328 2239.30181  -0.205   0.8380  
+word_length                -0.36317    0.23215   33.03972  -1.564   0.1273  
+zipf_frequency             -0.61873    0.35809   32.93471  -1.728   0.0934 .
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Correlation of Fixed Effects:
+            (Intr) typNtu typMre typMru blck_n wrd_ln
+typNtrlunxp -0.148                                   
+typMrtvexpc -0.149  0.500                            
+typMrtvunxp -0.147  0.500  0.500                     
+block_n     -0.218  0.000  0.000  0.001              
+word_length -0.737  0.001  0.003  0.001  0.002       
+zipf_frqncy -0.820  0.001  0.000 -0.001  0.007  0.362
+
+$ANOVA
+Analysis of Deviance Table (Type II Wald chisquare tests)
+
+Response: p2_C3C4
+                Chisq Df Pr(>Chisq)  
+type           4.4260  3    0.21899  
+block_n        0.0418  1    0.83796  
+word_length    2.4473  1    0.11772  
+zipf_frequency 2.9854  1    0.08402 .
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+

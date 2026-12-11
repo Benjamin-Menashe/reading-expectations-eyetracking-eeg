@@ -1,0 +1,65 @@
+$`LME Summary`
+Linear mixed model fit by REML. t-tests use Satterthwaite's method ['lmerModLmerTest']
+Formula: msbkRT ~ word_n_in_sentence * type + block_n + (1 | PID) + (1 |      CID) + (1 | sentence_PID)
+   Data: df_67
+
+REML criterion at convergence: 63963.3
+
+Scaled residuals: 
+     Min       1Q   Median       3Q      Max 
+-2.06609 -0.79613 -0.07405  0.75617  2.76793 
+
+Random effects:
+ Groups       Name        Variance Std.Dev.
+ sentence_PID (Intercept)  398.662 19.967  
+ CID          (Intercept)    8.119  2.849  
+ PID          (Intercept)  852.558 29.199  
+ Residual                 9231.756 96.082  
+Number of obs: 5323, groups:  sentence_PID, 3507; CID, 36; PID, 28
+
+Fixed effects:
+                                              Estimate Std. Error         df t value Pr(>|t|)    
+(Intercept)                                  345.50916   35.14237 3083.38785   9.832   <2e-16 ***
+word_n_in_sentence                             0.06315    5.30899 3126.84634   0.012   0.9905    
+typeNeutral\nunexpected                       30.59981   48.96926 3155.33123   0.625   0.5321    
+typeMirative\nexpected                         9.37081   48.98890 3201.51426   0.191   0.8483    
+typeMirative\nunexpected                     116.85208   48.77220 3165.80675   2.396   0.0166 *  
+block_n                                        0.93317    0.80831 3193.44344   1.154   0.2484    
+word_n_in_sentence:typeNeutral\nunexpected    -3.15107    7.51576 3126.97516  -0.419   0.6751    
+word_n_in_sentence:typeMirative\nexpected     -0.42851    7.52082 3174.71110  -0.057   0.9546    
+word_n_in_sentence:typeMirative\nunexpected  -16.70713    7.48382 3136.63705  -2.232   0.0257 *  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Correlation of Fixed Effects:
+            (Intr) wrd___ typNtu typMre typMru blck_n w___:Nu w___:e
+wrd_n_n_snt -0.981                                                  
+typNtrlunxp -0.695  0.704                                           
+typMrtvexpc -0.695  0.703  0.499                                    
+typMrtvunxp -0.698  0.707  0.501  0.500                             
+block_n     -0.080 -0.001  0.002  0.002 -0.002                      
+wrd_n_n_:Nu  0.693 -0.706 -0.997 -0.497 -0.500 -0.001               
+wrd_n_n_:Me  0.692 -0.706 -0.497 -0.997 -0.499 -0.003  0.498        
+wrd_n_n_:Mu  0.696 -0.709 -0.500 -0.499 -0.997  0.002  0.501   0.500
+
+$EMMeans
+  type                word_n_in_sentence.trend   SE  df asymp.LCL asymp.UCL
+ Neutral\nexpected                      0.0631 5.31 Inf     -10.3     10.47
+ Neutral\nunexpected                   -3.0879 5.32 Inf     -13.5      7.34
+ Mirative\nexpected                    -0.3654 5.33 Inf     -10.8     10.08
+ Mirative\nunexpected                 -16.6440 5.28 Inf     -27.0     -6.30
+
+Results are averaged over the levels of: word_n_in_sentence 
+Degrees-of-freedom method: asymptotic 
+Confidence level used: 0.95 
+
+$Contrasts
+  contrast                   estimate   SE  df z.ratio p.value
+ Neutral\nexpected effect        6.76 6.13 Inf   1.103  0.2699
+ Neutral\nunexpected effect      2.56 6.14 Inf   0.417  0.6765
+ Mirative\nexpected effect       6.19 6.15 Inf   1.007  0.3138
+ Mirative\nunexpected effect   -15.51 6.10 Inf  -2.542  0.0110
+
+Results are averaged over the levels of: word_n_in_sentence 
+Degrees-of-freedom method: asymptotic 
+
