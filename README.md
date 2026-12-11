@@ -52,7 +52,6 @@ reading-expectations-eyetracking-eeg/
 
 ---
 
-## Privacy & Data Notes
+## Ethics Statement
 
-- **Anonymization:** All participant demographic fields (`date`, `start_time`, `gender`, `yob`) and unaggregated raw recordings are excluded.
-- **Self-Contained Epoch Archives:** To host the 500 Hz epoch time-series directly in this repository, `eeg_epochs_processed.zip` contains the 22 analyzed EEG participants (excluding `bad_subjects_C3C4.rds`), analyzed sentence positions (`word_n_in_sentence` 6–8: target, `T+1`, `T+2`), and analyzed channels (`C3C4`, `Fz`, `Fp1`) rounded to `0.001 µV`.
+The experimental protocol was approved by the Institutional Review Board at Bar-Ilan University. All participants provided written informed consent prior to participation, and all data shared in this repository are fully anonymized.
